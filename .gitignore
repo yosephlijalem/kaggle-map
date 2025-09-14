@@ -6,3 +6,4 @@ env/
 data/**
 kaggle.json
 submissions/**
+anaconda_projects/
